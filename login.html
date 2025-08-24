@@ -1,0 +1,72 @@
+<!doctype html>
+<html>
+    <head>
+        <title>
+            login
+        </title>
+        <style>
+             body {
+      background: rgb(205, 219, 223);         
+      font-family: Arial;            
+      text-align: center;            
+      margin-top: 100px;             
+    }
+
+    .box {
+      background: white;             
+      padding: 20px;                 
+      width: 250px;                  
+      margin: auto;                  
+      border-radius: 10px;           
+    }
+    input  {
+        background-color: rgb(170, 213, 238);
+      width: 90%;                    
+      padding: 10px;                 
+      margin: 8px 0;                 
+      border-radius: 5px;            
+      border: 1px solid #ccc;        
+    }
+    button{
+        width: 48%;                    
+        padding: 10px;                 
+        margin: 8px 1%;                
+        color: white;
+        border-radius: 5px;
+        border: none;
+        cursor: pointer;
+    }
+    button:first-of-type {
+        background-color: blue;        
+    }
+    button:last-of-type {
+        background-color: green;       
+    }
+
+    /* just added these */
+    .welcome {
+        font-size: 34px;
+        font-weight: bold;
+        margin-bottom: 15px;
+        color: #501fac;
+    }
+    .welcome span {
+        color: rgb(15, 17, 14);  /* HireLog color */
+    }
+        </style>
+    </head>
+    <body>
+        <!--  -->
+        <div class="welcome">Ayo , just spawned in  <span>HireLog</span></div>
+
+        <div class="box">
+            <h2> Login </h2>
+            <input type="text" placeholder="User Id"><br>
+            <input type="password" placeholder="Passcode"><br>
+
+            <button>Login</button>
+            <button>Sign Up</button>
+        </div>
+    </body>
+    </html>
+</html>
